@@ -168,3 +168,13 @@ type UserInteractions struct {
 	Name  string `json:"name"`  // 关注 粉丝 获赞与收藏
 	Count string `json:"count"` // 数量
 }
+
+// AccountAnalysisResult 账号分析结果，与 workflow 返回的 JSON 一致
+type AccountAnalysisResult struct {
+	Category       string `json:"category"`
+	SubCategory    string `json:"sub_category"`
+	Monetization   string `json:"monetization"`
+	Tone           string `json:"tone"`
+	ContentStyle   string `json:"content_style"`
+	TargetAudience string `json:"target_audience"`
+}
